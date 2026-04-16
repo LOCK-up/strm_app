@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "749068429479",
+    "project_id": "strm-project-6d934",
+    "storage_bucket": "strm-project-6d934.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749068429479:android:ab661e19a72593f1879382",
+        "android_client_info": {
+          "package_name": "com.example.strm_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeFuw_NF7mHr-IVx71n0IMN9zjt76cMuo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
